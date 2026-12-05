@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHAYAMA | Contact</title>
+    <!-- Exception: Google Fonts link -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;600&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="./index.html">
+            <img class="logo logo-light" src="./images/logo.webp" alt="SHAYAMA logo">
+            <img class="logo logo-night" src="./images/logo-dark.webp" alt="SHAYAMA logo">
+        </a>
+        <div class="nav-buttons">
+            <button type="button" id="theme-button" class="icon-button">&#9790;</button>
+            <button type="button" id="menu-button" class="icon-button">&#9776;</button>
+        </div>
+        <nav id="menu">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./products.html">Products</a></li>
+                <li><a href="./contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section">
+            <h1>Visit or ask us</h1>
+            <p>Apna Nagar, Biaora, Rajgarh, Madhya Pradesh</p>
+            <p>Open 10 a.m. to 9 p.m. Closed on Sunday.</p>
+            <a class="button" href="tel:+919425305353">Call Us</a>
+            <a class="button button-dark" href="https://wa.me/919425305353">WhatsApp Us</a>
+        </section>
+
+        <section class="section">
+            <h2>Send a request</h2>
+            <!-- [TO REPLACE] FORM_ID and the entry numbers with your Google Form values -->
+            <form id="contact-form" class="contact-form" action="https://docs.google.com/forms/d/e/FORM_ID/formResponse">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="entry.1111" required minlength="2">
+
+                <label for="phone">Phone (10 digits)</label>
+                <input type="text" id="phone" name="entry.2222" required minlength="10" maxlength="10">
+
+                <p>I want to</p>
+                <label><input type="radio" name="entry.3333" value="Inquiry" required> Ask a question</label>
+                <label><input type="radio" name="entry.3333" value="Store visit"> Book a store visit</label>
+
+                <label for="date">Visit date (Monday to Saturday)</label>
+                <input type="text" id="date" name="entry.4444" maxlength="20">
+
+                <label for="size">Shoe size (UK 3 to 11)</label>
+                <input type="number" id="size" name="entry.5555">
+
+                <label for="message">Message</label>
+                <input type="text" id="message" name="entry.6666" required maxlength="200">
+
+                <button type="submit" class="button">Send Request</button>
+                <p id="form-note"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <img class="logo" src="./images/logo-dark.webp" alt="SHAYAMA logo">
+        <p class="footer-links">
+            <a href="./index.html">Home</a>
+            <a href="./about.html">About</a>
+            <a href="./products.html">Products</a>
+            <a href="./contact.html">Contact</a>
+        </p>
+        <p>Apna Nagar, Biaora, Rajgarh, Madhya Pradesh</p>
+        <p>10 a.m. to 9 p.m. | Sunday closed</p>
+        <p class="footer-links">
+            <a href="tel:+919425305353">Call 9425305353</a>
+            <a href="https://wa.me/919425305353">WhatsApp Us</a>
+        </p>
+        <p>Product images are illustrative. Prices are sample prices.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

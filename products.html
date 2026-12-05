@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHAYAMA | Products</title>
+    <!-- Exception: Google Fonts link -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;600&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="./index.html">
+            <img class="logo logo-light" src="./images/logo.webp" alt="SHAYAMA logo">
+            <img class="logo logo-night" src="./images/logo-dark.webp" alt="SHAYAMA logo">
+        </a>
+        <div class="nav-buttons">
+            <button type="button" id="theme-button" class="icon-button">&#9790;</button>
+            <button type="button" id="menu-button" class="icon-button">&#9776;</button>
+        </div>
+        <nav id="menu">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./products.html" class="active">Products</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section">
+            <h1>Our products</h1>
+            <p>Sample prices from &#8377;2000. UK 7 to 9 adds &#8377;300. UK 10 and 11 adds &#8377;600.</p>
+            <a class="button" href="#cart">View Cart (<span id="cart-count">0</span>)</a>
+            <div id="filters" class="options">
+                <button type="button" class="filter-button selected" data-filter="all">All</button>
+                <button type="button" class="filter-button" data-filter="sneakers">Sneakers</button>
+                <button type="button" class="filter-button" data-filter="sports">Sports</button>
+                <button type="button" class="filter-button" data-filter="sandals">Sandals</button>
+                <button type="button" class="filter-button" data-filter="boots">Boots</button>
+                <button type="button" class="filter-button" data-filter="formals">Formals</button>
+            </div>
+            <div id="product-grid" class="grid">
+                <article class="card sporty" data-name="Cloud Chunk" data-category="sneakers" data-base="2499" data-price="2499" data-size="3" data-colour="Orange">
+                    <img class="product-image" src="./images/sneaker-1.webp" alt="Cloud Chunk, sneakers">
+                    <h3>Cloud Chunk</h3>
+                    <p>A chunky everyday sneaker with a bold layered sole.</p>
+                    <p class="price">&#8377;2499</p>
+                    <p>Colour</p>
+                    <div class="options">
+                        <button type="button" class="colour-button selected" data-colour="Orange" data-image="./images/sneaker-1.webp">Orange</button>
+                        <button type="button" class="colour-button" data-colour="Navy" data-image="./images/sneaker-1-b.webp">Navy</button>
+                        <button type="button" class="colour-button" data-colour="Black" data-image="./images/sneaker-1-c.webp">Black</button>
+                    </div>
+                    <p>Size (UK)</p>
+                    <div class="options">
+                        <button type="button" class="size-button selected" data-size="3">3</button>
+                        <button type="button" class="size-button" data-size="4">4</button>
+                        <button type="button" class="size-button" data-size="5">5</button>
+                        <button type="button" class="size-button" data-size="6">6</button>
+                        <button type="button" class="size-button" data-size="7">7</button>
+                        <button type="button" class="size-button" data-size="8">8</button>
+                        <button type="button" class="size-button" data-size="9">9</button>
+                        <button type="button" class="size-button" data-size="10">10</button>
+                        <button type="button" class="size-button" data-size="11">11</button>
+                    </div>
+                    <div class="actions">
+                        <button type="button" class="button add-button">Add to Cart</button>
+                        <a class="button button-dark buy-link" href="https://wa.me/919425305353?text=Hello SHAYAMA, I want to buy Cloud Chunk, colour Orange, size UK 3, price Rs 2499">Buy Now</a>
+                    </div>
+                </article>
+                <article class="card sporty" data-name="Campus Retro" data-category="sneakers" data-base="3499" data-price="3499" data-size="3" data-colour="Navy">
+                    <img class="product-image" src="./images/sneaker-2.webp" alt="Campus Retro, sneakers">
+                    <h3>Campus Retro</h3>
+                    <p>A clean low-top with an old-school court mood.</p>
+                    <p class="price">&#8377;3499</p>
+                    <p>Colour</p>
+                    <div class="options">
+                        <button type="button" class="colour-button selected" data-colour="Navy" data-image="./images/sneaker-2.webp">Navy</button>
+                        <button type="button" class="colour-button" data-colour="Brandy" data-image="./images/sneaker-2-b.webp">Brandy</button>
+                        <button type="button" class="colour-button" data-colour="Teal" data-image="./images/sneaker-2-c.webp">Teal</button>
+                    </div>
+                    <p>Size (UK)</p>
+                    <div class="options">
+                        <button type="button" class="size-button selected" data-size="3">3</button>
+                        <button type="button" class="size-button" data-size="4">4</button>
+                        <button type="button" class="size-button" data-size="5">5</button>
+                        <button type="button" class="size-button" data-size="6">6</button>
+                        <button type="button" class="size-button" data-size="7">7</button>
+                        <button type="button" class="size-button" data-size="8">8</button>
+                        <button type="button" class="size-button" data-size="9">9</button>
+                        <button type="button" class="size-button" data-size="10">10</button>
+                        <button type="button" class="size-button" data-size="11">11</button>
+                    </div>
+                    <div class="actions">
+                        <button type="button" class="button add-button">Add to Cart</button>
+                        <a class="button button-dark buy-link" href="https://wa.me/919425305353?text=Hello SHAYAMA, I want to buy Campus Retro, colour Navy, size UK 3, price Rs 3499">Buy Now</a>
+                    </div>
+                </article>
+                <article class="card sporty" data-name="Street High" data-category="sneakers" data-base="4999" data-price="4999" data-size="3" data-colour="Red">
+                    <img class="product-image" src="./images/sneaker-3.webp" alt="Street High, sneakers">
+                    <h3>Street High</h3>
+                    <p>A high-top with an ankle strap for statement fits.</p>
+                    <p class="price">&#8377;4999</p>
+                    <p>Colour</p>
+                    <div class="options">
+                        <button type="button" class="colour-button selected" data-colour="Red" data-image="./images/sneaker-3.webp">Red</button>
+                        <button type="button" class="colour-button" data-colour="Navy" data-image="./images/sneaker-3-b.webp">Navy</button>
+                        <button type="button" class="colour-button" data-colour="Black" data-image="./images/sneaker-3-c.webp">Black</button>
+                    </div>
+                    <p>Size (UK)</p>
+                    <div class="options">
+                        <button type="button" class="size-button selected" data-size="3">3</button>
+                        <button type="button" class="size-button" data-size="4">4</button>
+                        <button type="button" class="size-button" data-size="5">5</button>
+                        <button type="button" class="size-button" data-size="6">6</button>
+                        <button type="button" class="size-button" data-size="7">7</button>
+                        <button type="button" class="size-button" data-size="8">8</button>
+                        <button type="button" class="size-button" data-size="9">9</button>
+                        <button type="button" class="size-button" data-size="10">10</button>
+                        <button type="button" class="size-button" data-size="11">11</button>
+                    </div>
+                    <div class="actions">
+                        <button type="button" class="button add-button">Add to Cart</button>
+                        <a class="button button-dark buy-link" href="https://wa.me/919425305353?text=Hello SHAYAMA, I want to buy Street High, colour Red, size UK 3, price Rs 4999">Buy Now</a>
+                    </div>
+                </article>
+                <article class="card sporty" data-name="Wave Glide" data-category="sneakers" data-base="6999" data-price="6999" data-size="3" data-colour="Navy">
+                    <img class="product-image" src="./images/sneaker-4.webp" alt="Wave Glide, sneakers">
+                    <h3>Wave Glide</h3>
+                    <p>An easy slip-on with a futuristic wave sole.</p>
+                    <p class="price">&#8377;6999</p>
+                    <p>Colour</p>
+                    <div class="options">
+                        <button type="button" class="colour-button selected" data-colour="Navy" data-image="./images/sneaker-4.webp">Navy</button>
+                        <button type="button" class="colour-button" data-colour="Cream" data-image="./images/sneaker-4-b.webp">Cream</button>
+                        <button type="button" class="colour-button" data-colour="Black Red" data-image="./images/sneaker-4-c.webp">Black Red</button>
+                    </div>
+                    <p>Size (UK)</p>
+                    <div class="options">
+                        <button type="button" class="size-button selected" data-size="3">3</button>
+                        <button type="button" class="size-button" data-size="4">4</button>
+                        <button type="button" class="size-button" data-size="5">5</button>
+                        <button type="button" class="size-button" data-size="6">6</button>
+                        <button type="button" class="size-button" data-size="7">7</button>
+                        <button type="button" class="size-button" data-size="8">8</button>
+                        <button type="button" class="size-button" data-size="9">9</button>
+                        <button type="button" class="size-button" data-size="10">10</button>
+                        <button type="button" class="size-button" data-size="11">11</button>
+                    </div>
+                    <div class="actions">
+                        <button type="button" class="button add-button">Add to Cart</button>
+                        <a class="button button-dark buy-link" href="https://wa.me/919425305353?text=Hello SHAYAMA, I want to buy Wave Glide, colour Navy, size UK 3, price Rs 6999">Buy Now</a>
+                    </div>
+                </article>
+                <article class="card sporty" data-name="Pace Runner" data-category="sports" data-base="3999" data-price="3999" data-size="3" data-colour="Teal">
+                    <img class="product-image" src="./images/sports-1.webp" alt="Pace Runner, sports">
+                    <h3>Pace Runner</h3>
+                    <p>A mesh running shoe with a curved, cushioned look.</p>
+                    <p class="price">&#8377;3999</p>
+                    <p>Colour</p>
+                    <div class="options">
+                        <button type="button" class="colour-button selected" data-colour="Teal" data-image="./images/sports-1.webp">Teal</button>
+                        <button type="button" class="colour-button" data-colour="Navy" data-image="./images/sports-1-b.webp">Navy</button>
+                        <button type="button" class="colour-button" data-colour="Cream" data-image="./images/sports-1-c.webp">Cream</button>
+                    </div>
+                    <p>Size (UK)</p>
+                    <div class="options">
+                        <button type="button" class="size-button selected" data-size="3">3</button>
+                        <button type="button" class="size-button" data-size="4">4</button>
+                        <button type="button" class="size-button" data-size="5">5</button>
+                        <button type="button" class="size-button" data-size="6">6</button>
+                        <button type="button" class="size-button" data-size="7">7</button>
+                        <button type="button" class="size-button" data-size="8">8</button>
+                        <button type="button" class="size-button" data-size="9">9</button>
+                        <button type="button" class="size-button" data-size="10">10</button>
+                        <button type="button" class="size-button" data-size="11">11</button>
+                    </div>
+                    <div class="actions">
+                        <button type="button" class="button add-button">Add to Cart</button>
+                        <a class="button button-dark buy-link" href="https://wa.me/919425305353?text=Hello SHAYAMA, I want to buy Pace Runner, colour Teal, size UK 3, price Rs 3999">Buy Now</a>
+                    </div>
+                </article>
+                <article class="card sporty" data-name="Grip Trainer" data-category="sports" data-base="5999" data-price="5999" data-size="3" data-colour="Black Red">
+                    <img class="product-image" src="./images/sports-2.webp" alt="Grip Trainer, sports">
+                    <h3>Grip Trainer</h3>
+                    <p>A strapped trainer with a flat, wide sole.</p>
+                    <p class="price">&#8377;5999</p>
+                    <p>Colour</p>
+                    <div class="options">
+                        <button type="button" class="colour-button selected" data-colour="Black Red" data-image="./images/sports-2.webp">Black Red</button>
+                        <button type="button" class="colour-button" data-colour="Steel Navy" data-image="./images/sports-2-b.webp">Steel Navy</button>
+                        <button type="button" class="colour-button" data-colour="Cream Teal" data-image="./images/sports-2-c.webp">Cream Teal</button>
+                    </div>
+                    <p>Size (UK)</p>
+                    <div class="options">
+                        <button type="button" class="size-button selected" data-size="3">3</button>
+                        <button type="button" class="size-button" data-size="4">4</button>
+                        <button type="button" class="size-button" data-size="5">5</button>
+                        <button type="button" class="size-button" data-size="6">6</button>
+                        <button type="button" class="size-button" data-size="7">7</button>
+                        <button type="button" class="size-button" data-size="8">8</button>
+                        <button type="button" class="size-button" data-size="9">9</button>
+                        <button type="button" class="size-button" data-size="10">10</button>
+                        <button type="button" class="size-button" data-size="11">11</button>
+                    </div>
+                    <div class="actions">
+                        <button type="button" class="button add-button">Add to Cart</button>
+                        <a class="button button-dark buy-link" href="https://wa.me/919425305353?text=Hello SHAYAMA, I want to buy Grip Trainer, colour Black Red, size UK 3, price Rs 5999">Buy Now</a>
+                    </div>
+                </article>
+                <article class="card sporty" data-name="Sunday Strap" data-category="sandals" data-base="2000" data-price="2000" data-size="3" data-colour="Tan">
+                    <img class="product-image" src="./images/sandal-1.webp" alt="Sunday Strap, sandals">
+                    <h3>Sunday Strap</h3>
+                    <p>A two-strap sandal for relaxed, chic days.</p>
+                    <p class="price">&#8377;2000</p>
+                    <p>Size (UK)</p>
+                    <div class="options">
+                        <button type="button" class="size-button selected" data-size="3">3</button>
+                        <button type="button" class="size-button" data-size="4">4</button>
+                        <button type="button" class="size-button" data-size="5">5</button>
+                        <button type="button" class="size-button" data-size="6">6</button>
+                        <button type="button" class="size-button" data-size="7">7</button>
+                        <button type="button" class="size-button" data-size="8">8</button>
+                        <button type="button" class="size-button" data-size="9">9</button>
+                        <button type="button" class="size-button" data-size="10">10</button>
+                        <button type="button" class="size-button" data-size="11">11</button>
+                    </div>
+                    <div class="actions">
+                        <button type="button" class="button add-button">Add to Cart</button>
+                        <a class="button button-dark buy-link" href="https://wa.me/919425305353?text=Hello SHAYAMA, I want to buy Sunday Strap, colour Tan, size UK 3, price Rs 2000">Buy Now</a>
+                    </div>
+                </article>
+                <article class="card leather" data-name="Classic Derby" data-category="formals" data-base="10999" data-price="10999" data-size="3" data-colour="Brandy">
+                    <img class="product-image" src="./images/formal-1.webp" alt="Classic Derby, formals">
+                    <h3>Classic Derby</h3>
+                    <p>A polished brandy derby for sharp occasions.</p>
+                    <p class="price">&#8377;10999</p>
+                    <p>Size (UK)</p>
+                    <div class="options">
+                        <button type="button" class="size-button selected" data-size="3">3</button>
+                        <button type="button" class="size-button" data-size="4">4</button>
+                        <button type="button" class="size-button" data-size="5">5</button>
+                        <button type="button" class="size-button" data-size="6">6</button>
+                        <button type="button" class="size-button" data-size="7">7</button>
+                        <button type="button" class="size-button" data-size="8">8</button>
+                        <button type="button" class="size-button" data-size="9">9</button>
+                        <button type="button" class="size-button" data-size="10">10</button>
+                        <button type="button" class="size-button" data-size="11">11</button>
+                    </div>
+                    <div class="actions">
+                        <button type="button" class="button add-button">Add to Cart</button>
+                        <a class="button button-dark buy-link" href="https://wa.me/919425305353?text=Hello SHAYAMA, I want to buy Classic Derby, colour Brandy, size UK 3, price Rs 10999">Buy Now</a>
+                    </div>
+                </article>
+                <article class="card leather" data-name="Luxe Chelsea" data-category="boots" data-base="13999" data-price="13999" data-size="3" data-colour="Espresso">
+                    <img class="product-image" src="./images/boot-1.webp" alt="Luxe Chelsea, boots">
+                    <h3>Luxe Chelsea</h3>
+                    <p>A sleek deep-brown boot with a timeless shape.</p>
+                    <p class="price">&#8377;13999</p>
+                    <p>Size (UK)</p>
+                    <div class="options">
+                        <button type="button" class="size-button selected" data-size="3">3</button>
+                        <button type="button" class="size-button" data-size="4">4</button>
+                        <button type="button" class="size-button" data-size="5">5</button>
+                        <button type="button" class="size-button" data-size="6">6</button>
+                        <button type="button" class="size-button" data-size="7">7</button>
+                        <button type="button" class="size-button" data-size="8">8</button>
+                        <button type="button" class="size-button" data-size="9">9</button>
+                        <button type="button" class="size-button" data-size="10">10</button>
+                        <button type="button" class="size-button" data-size="11">11</button>
+                    </div>
+                    <div class="actions">
+                        <button type="button" class="button add-button">Add to Cart</button>
+                        <a class="button button-dark buy-link" href="https://wa.me/919425305353?text=Hello SHAYAMA, I want to buy Luxe Chelsea, colour Espresso, size UK 3, price Rs 13999">Buy Now</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="cart" class="section banner">
+            <h2>Your cart</h2>
+            <ul id="cart-list"></ul>
+            <p class="price">Total: &#8377;<span id="cart-total">0</span></p>
+            <a id="cart-order" class="button" href="https://wa.me/919425305353">Order on WhatsApp</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <img class="logo" src="./images/logo-dark.webp" alt="SHAYAMA logo">
+        <p class="footer-links">
+            <a href="./index.html">Home</a>
+            <a href="./about.html">About</a>
+            <a href="./products.html">Products</a>
+            <a href="./contact.html">Contact</a>
+        </p>
+        <p>Apna Nagar, Biaora, Rajgarh, Madhya Pradesh</p>
+        <p>10 a.m. to 9 p.m. | Sunday closed</p>
+        <p class="footer-links">
+            <a href="tel:+919425305353">Call 9425305353</a>
+            <a href="https://wa.me/919425305353">WhatsApp Us</a>
+        </p>
+        <p>Product images are illustrative. Prices are sample prices.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
