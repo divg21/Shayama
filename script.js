@@ -254,10 +254,50 @@ if (productGrid) {
     showCart();
 }
 
-// Form message (the browser checks required and minlength first)
-const contactForm = document.getElementById("contact-form");
-if (contactForm) {
-    contactForm.addEventListener("submit", function () {
-        document.getElementById("form-note").textContent = "Sending your request...";
+// Contact form: check the boxes, then open WhatsApp with the message ready
+const sendButton = document.getElementById("send-button");
+if (sendButton) {
+    // true when the text has only the digits 0 to 9
+    function onlyDigits(text) {
+        for (const letter of text) {
+            if ("0123456789".indexOf(letter) === -1) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    sendButton.addEventListener("click", function () {
+        const note = document.getElementById("form-note");
+        const name = document.getElementById("name").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const request = document.querySelector('input[name="request"]:checked').value;
+        const date = document.getElementById("date").value.trim();
+        const size = document.getElementById("size").value.trim();
+        const message = document.getElementById("message").value.trim();
+
+        if (name.length < 2) {
+            note.textContent = "Please enter your name.";
+        } else if (phone.length !== 10 || !onlyDigits(phone)) {
+            note.textContent = "Please enter a 10 digit phone number.";
+        } else if (request === "Store visit" && date === "") {
+            note.textContent = "Please enter the day and time you want to visit.";
+        } else if (size !== "" && (parseInt(size) < 3 || parseInt(size) > 11)) {
+            note.textContent = "Shoe size must be between UK 3 and 11.";
+        } else if (message === "") {
+            note.textContent = "Please type a short message.";
+        } else {
+            let text = `Hello SHAYAMA, my name is ${name}. Phone: ${phone}. Request: ${request}.`;
+            if (date !== "") {
+                text += ` Visit: ${date}.`;
+            }
+            if (size !== "") {
+                text += ` Shoe size: UK ${size}.`;
+            }
+            text += ` Message: ${message}`;
+            note.textContent = "Opening WhatsApp...";
+            // encodeURIComponent keeps spaces and symbols safe inside the link
+            window.location.href = "https://wa.me/919425305353?text=" + encodeURIComponent(text);
+        }
     });
 }
